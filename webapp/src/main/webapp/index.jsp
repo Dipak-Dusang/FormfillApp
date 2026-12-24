@@ -205,6 +205,9 @@ footer{
         <input type="text" id="name" placeholder="Your Name" required>
 	<input type="text" id="wife's name" placeholder="wife's name" required>
         <input type="email" id="email" placeholder="Your Email" required>
+
+	<textarea id="message1" rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
         <textarea id="message" rows="5" placeholder="Your Message"></textarea>
         <button type="submit">Send Message</button>
     </form>
