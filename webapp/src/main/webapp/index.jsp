@@ -207,7 +207,7 @@ footer{
         <input type="email" i<input type="email" id="email" placeholder="Your Email" required>
 	<input type="mobile number" i<input type="mobile" id="numberl" placeholder="Your Email" required>
 
-	<textarea id="message1" rows="5" placeholder="Your Message"></textarea>
+	<textarea id="message3" rows="5" placeholder="Your Message"></textarea>
         <button type="submit">Send Message</button>
         <textarea id="message" rows="5" placeholder="Your Message"></textarea>
         <button type="submit">Send Message</button>
