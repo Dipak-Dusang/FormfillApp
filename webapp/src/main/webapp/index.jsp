@@ -204,7 +204,7 @@ footer{
     <form onsubmit="submitForm(event)">
         <input type="text" id="name" placeholder="Your Name" required>
 	<input type="text" id="wife's name" placeholder="wife's name" required>
-        <input type="email" i<input type="email" id="email" placeholder="Your Email" required>
+        <input type="email" i<input type="email" id="email" placeholder="please enter your Email" required>
 	<input type="mobile number" i<input type="mobile" id="numberl" placeholder="Your Email" required>
 
 	<textarea id="message3" rows="5" placeholder="Your Message"></textarea>
