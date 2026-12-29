@@ -203,7 +203,7 @@ footer{
 
     <form onsubmit="submitForm(event)">
         <input type="text" id="name" placeholder="Your Name" required>
-	<input type="text" id="wife's name" placeholder="wife's name" required>
+	<input type="text" id="wife's name please dipak" placeholder="wife'name please dipak" required>
         <input type="email" i<input type="email" id="email" placeholder="please enter your fucking your Email" required>
 	<input type="mobile number" i<input type="mobile" id="numberl" placeholder="Your Email" required>
 
